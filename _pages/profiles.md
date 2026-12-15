@@ -35,7 +35,7 @@ nav_order: 5
 
 ### PhD students
 
-- Vu-Truong Le (2025, Computer Science)
+
 
 ### Master's students
 
