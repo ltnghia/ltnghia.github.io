@@ -1,6 +1,32 @@
 ---
 ---
 
+@inproceedings{VoICLR2027,
+  bibtex_show={true},
+  abbr={ICLR},
+  title={Kingfisher: Fast Personalized Visual Autoregressive Generation via Scale-Aware Prompt-Conditioned Scale Decomposition},
+  author={Dinh-Khoi Vo and Akihiro Sugimoto and Minh-Triet Tran and Trung-Nghia Le},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2027},
+  pdf={https://arxiv.org/abs/2610.23238},
+  note        = {(A* Rank)},
+  project_page={https://vdkhoi20.github.io/KINGFISHER},
+  abstract={Personalized image generation has been extensively studied in diffusion models, often relying on subject-specific optimization of model weights, textual embeddings, LoRA modules, or adapters. Recent studies have established that early-scale representations strongly control global semantics and appearance in visual autoregressive models. Building on this observation, we introduce Kingfisher, a model-tuning-free framework that explicitly decomposes early scale codes for personalization through prompt-conditioned scale-code decomposition. Kingfisher constructs neutral-style and object-content subspaces from prompt-guided predictions of a frozen generator to extract content- and style-related components from early residual scale codes. Given two real images, Kingfisher first decomposes their early scale codes, then recomposes the content components of one image with the style components of the other into a compact semantic prefix. The frozen generator subsequently predicts the remaining scales through bitwise self-correction for coherent refinement. Experiments on CSD-100 show that Kingfisher achieves strong content preservation and the highest style and text alignment among the evaluated methods, while reducing preparation time by at least 55x compared with diffusion-based methods and by 10.5x compared with CSD-VAR on the same backbone.}
+}
+
+@inproceedings{NguyenICLR2027,
+  bibtex_show={true},
+  abbr={ICLR},
+  title={PhysPlan: Grounded Physical State Reasoning and Graph-Guided Optimization for Physically Plausible Video Generation},
+  author={Minh-Loi Nguyen* and Xuan-Vu Le* and Trung-Nghia Le** and Tam V. Nguyen and Minh-Triet Tran and Thanh-Toan Do**},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2027},
+  pdf={https://arxiv.org/abs/2609.13006},
+  note        = {(A* Rank)},
+  project_page={https://physplan.github.io},
+  abstract={Video diffusion models (VDMs) synthesize photorealistic content, yet they often fail to follow the course that a physical phenomenon should take within a given scene. Recent training-free methods let a vision-language model (VLM) plan the phenomenon and guide a frozen VDM toward the plan; however, such plans are derived from the prompt and consumed as whole keyframes or trajectories, which leaves unspecified where the consequences land in the observed scene and turns incidental visual details into optimization targets. We observe that a phenomenon specified in words unfolds as sparse, local changes to the physical state of the observed scene. Building on this observation, we present PhysPlan, a training-free image-to-video framework that represents a phenomenon as a grounded state graph and uses this graph to decide what, where, and when the guidance constrains. Grounded Physical State Reasoning decomposes the phenomenon into physical deltas, each stating which objects change, to what state, and by which physical rule, and translates each delta into graph edits, verified by deterministic checks, that leave all other objects unchanged. Graph-Guided Test-Time Optimization renders a keyframe for each state, measures the denoised estimates only along the properties selected by the edits, and concentrates the update on the edited objects. On PhyGenBench and Physics-IQ, PhysPlan raises its base model from 0.52 to 0.77 and from 27.1 to 38.2, surpassing the strongest prior I2V method (0.60 and 34.6), and lowers FVD by over 20%.}
+}
+
 @inproceedings{TrinhWACV2027,
   abbr        = {WACV},
   bibtex_show = {true},
@@ -60,30 +86,6 @@
   year={2026},
   pdf={https://arxiv.org/abs/2611.04284},
   abstract={AI-assisted creative tools reduce the effort of authoring content, but delegating creative decisions to AI can make it difficult for authors to understand, correct, or redirect work. We present OmniScribble, a system for animating multi-object sketches that treats object decomposition and motion planning as editable artifacts. Rather than generating animation end-to-end, OmniScribble presents AI proposals at verification checkpoints, where authors can accept, repair, or regenerate them. Both manual and AI-assisted authoring operate on the intermediate representation and rendering pipeline, allowing us to isolate AI delegation. In a within-subject study with eight participants, AI-assisted authoring yielded a median within-participant reduction in completion time of 71.4\%, while perceived control and motion-intent alignment remained high. Interaction traces and interviews show that participants adapted to AI errors by repairing local issues, regenerating mismatches, and accepting proposals. These findings suggest that inspectable, repairable delegation enables generative automation while maintaining control over the outcome.}
-}
-
-@article{Vo2026Kingfisher,
-  bibtex_show={true},
-  abbr={arXiv},
-  title={Kingfisher: Fast Personalized Visual Autoregressive Generation via Scale-Aware Prompt-Conditioned Scale Decomposition},
-  author={Dinh-Khoi Vo and Akihiro Sugimoto and Minh-Triet Tran and Trung-Nghia Le},
-  journal={arXiv preprint arXiv:2610.23238},
-  year={2026},
-  pdf={https://arxiv.org/abs/2610.23238},
-  project_page={https://vdkhoi20.github.io/KINGFISHER},
-  abstract={Personalized image generation has been extensively studied in diffusion models, often relying on subject-specific optimization of model weights, textual embeddings, LoRA modules, or adapters. Recent studies have established that early-scale representations strongly control global semantics and appearance in visual autoregressive models. Building on this observation, we introduce Kingfisher, a model-tuning-free framework that explicitly decomposes early scale codes for personalization through prompt-conditioned scale-code decomposition. Kingfisher constructs neutral-style and object-content subspaces from prompt-guided predictions of a frozen generator to extract content- and style-related components from early residual scale codes. Given two real images, Kingfisher first decomposes their early scale codes, then recomposes the content components of one image with the style components of the other into a compact semantic prefix. The frozen generator subsequently predicts the remaining scales through bitwise self-correction for coherent refinement. Experiments on CSD-100 show that Kingfisher achieves strong content preservation and the highest style and text alignment among the evaluated methods, while reducing preparation time by at least 55x compared with diffusion-based methods and by 10.5x compared with CSD-VAR on the same backbone.}
-}
-
-@article{Nguyen2026PhysPlan,
-  bibtex_show={true},
-  abbr={arXiv},
-  title={PhysPlan: Grounded Physical State Reasoning and Graph-Guided Optimization for Physically Plausible Video Generation},
-  author={Minh-Loi Nguyen* and Xuan-Vu Le* and Trung-Nghia Le** and Tam V. Nguyen and Minh-Triet Tran and Thanh-Toan Do**},
-  journal={arXiv preprint arXiv:2609.13006},
-  year={2026},
-  pdf={https://arxiv.org/abs/2609.13006},
-  project_page={https://physplan.github.io},
-  abstract={Video diffusion models (VDMs) synthesize photorealistic content, yet they often fail to follow the course that a physical phenomenon should take within a given scene. Recent training-free methods let a vision-language model (VLM) plan the phenomenon and guide a frozen VDM toward the plan; however, such plans are derived from the prompt and consumed as whole keyframes or trajectories, which leaves unspecified where the consequences land in the observed scene and turns incidental visual details into optimization targets. We observe that a phenomenon specified in words unfolds as sparse, local changes to the physical state of the observed scene. Building on this observation, we present PhysPlan, a training-free image-to-video framework that represents a phenomenon as a grounded state graph and uses this graph to decide what, where, and when the guidance constrains. Grounded Physical State Reasoning decomposes the phenomenon into physical deltas, each stating which objects change, to what state, and by which physical rule, and translates each delta into graph edits, verified by deterministic checks, that leave all other objects unchanged. Graph-Guided Test-Time Optimization renders a keyframe for each state, measures the denoised estimates only along the properties selected by the edits, and concentrates the update on the edited objects. On PhyGenBench and Physics-IQ, PhysPlan raises its base model from 0.52 to 0.77 and from 27.1 to 38.2, surpassing the strongest prior I2V method (0.60 and 34.6), and lowers FVD by over 20%.}
 }
 
 @article{Nguyen2026CogCanvas,
